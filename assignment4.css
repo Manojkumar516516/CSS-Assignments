@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: black;
+    color: white;
+}
+
+
+.banner {
+    background-image:
+        linear-gradient(rgba(96, 96, 96, 0.6)),
+        url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+    background-size: cover;
+    background-position: center;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.small-text {
+    font-size: 14px;
+    color: white;
+    margin-bottom: 20px;
+    word-spacing: 3px;
+}
+
+.banner h1 {
+    font-size: 28px;
+    color: rgb(249, 249, 190);
+    text-shadow: 2px 2px 6px #000;
+    letter-spacing: 1px;
+}
+
+.content {
+    padding: 50px 60px;
+    background-color: black;
+}
+
+.content h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    letter-spacing: 2px;
+}
+
+.description {
+    font-size: 15px;
+    line-height: 1.7;
+    text-align: center;
+    margin-bottom: 30px;
+    color: rgb(234, 233, 233);
+}
+
+.content ol {
+    max-width: 600px;
+    margin: auto;
+    font-size: 14px;
+}
+
+.content ol li {
+    margin-bottom: 10px;
+    word-spacing: 2px;
+}

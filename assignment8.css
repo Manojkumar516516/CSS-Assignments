@@ -1,0 +1,53 @@
+body {
+    background-color: white;
+    font-family: Georgia, serif;
+}
+
+.container {
+    position: relative;
+    width: 700px;
+    height: 500px;
+    margin: 50px auto;
+}
+
+.card {
+    position: absolute;
+    width: 420px;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+.card1 {
+    background-color: rgb(136, 242, 253);
+    top: 20px;
+    left: 20px;
+    width: 500px;
+    height: 300px;
+}
+
+.card2 {
+    background-color: rgb(255, 85, 0);
+    top: 70px;
+    left: 120px;
+    width: 500px;
+    height: 300px;
+}
+
+.card3 {
+    background-color: rgb(30, 228, 30);
+    top: 120px;
+    left: 200px;
+    width: 500px;
+    height: 300px;
+}
+
+
+.card h2 {
+    margin-top: 0;
+}
+
+.card img {
+    width: 200px;
+    display: block;
+    margin: 50px auto;
+}

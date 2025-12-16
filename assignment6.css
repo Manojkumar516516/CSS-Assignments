@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.minmax {
+    background: linear-gradient(to right, rgb(15, 138, 138), rgb(4, 99, 47));
+    color: white;
+    padding: 15px;
+    text-align: center;
+    min-height: 80px;
+    max-height: 150px;
+}
+
+.section-title {
+    background-color: rgb(26, 26, 77);
+    color: white;
+    padding: 8px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.outline-box {
+    width: 120px;
+    height: 120px;
+    background-color: orange;
+    outline: 4px dotted black;
+    outline-offset: 6px;
+    margin: 20px;
+    text-align: center;
+    line-height: 120px;
+    font-weight: bold;
+}
+
+.text-title {
+    background-color: rgb(221, 221, 9);
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.text-content {
+    background: linear-gradient(to right, red, darkred);
+    color: white;
+    padding: 20px;
+    text-align: justify;
+    font-size: 14px;
+}
+
+.display {
+    background-color: rgb(3, 3, 82);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 10px;
+}
